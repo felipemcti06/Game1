@@ -1,0 +1,28 @@
+{
+  "name": "as-pequenas-exploradoras",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Jogo 2D infantil — As Pequenas Exploradoras",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port ${PORT:-4173}",
+    "start": "serve dist -s -l tcp://0.0.0.0:${PORT:-4173}",
+    "test": "node src/game/aabb.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "serve": "^14.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "@vitejs/plugin-react": "^5.0.2",
+    "tailwindcss": "^4.1.12",
+    "vite": "^7.1.3"
+  }
+}
